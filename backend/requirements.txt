@@ -1,0 +1,7 @@
+Django>=4.2,<6
+djangorestframework>=3.14,<4
+django-cors-headers>=4.3,<5
+PyMySQL>=1.1,<2
+Pillow>=10,<12
+requests
+python-dotenv
