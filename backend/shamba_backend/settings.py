@@ -69,8 +69,9 @@ if os.environ.get("DATABASE_URL"):
             conn_max_age=600
         )
     }
-DATABASES = {
-    "default": {
+    else:
+    DATABASES = {
+        "default": {
         "ENGINE": "django.db.backends.mysql",
         "NAME": "shamba_connect",
         "USER": "root",
