@@ -10,7 +10,7 @@ SECRET_KEY = "django-insecure-shamba-connect-eldoret-dev-key-change-for-producti
 
 DEBUG = True
 
-ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
+ALLOWED_HOSTS = ["127.0.0.1", "localhost","*"]
 
 INSTALLED_APPS = [
     "django.contrib.admin",
