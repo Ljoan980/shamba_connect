@@ -1,4 +1,4 @@
-export const API_BASE = "http://shamba_connect.onrender.com";
+export const API_BASE = "https://shamba_connect.onrender.com";
 
 export function formatKsh(value) {
   const amount = Number(value);

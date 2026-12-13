@@ -10,7 +10,7 @@ export default function PayWithMpesa() {
   async function payNow() {
     setMsg("Sending... Check your phone!");
     try {
-      const res = await fetch("http://shamba_connect.onrender.com/api/pay/", {
+      const res = await fetch("https://shamba_connect.onrender.com/api/pay/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ phone: phone, amount: amount }),
