@@ -105,7 +105,7 @@ REST_FRAMEWORK = {
         "rest_framework.parsers.FormParser",
     ],
 }
-
+CORS_ALLOW_ALL_ORIGINS = True
 CORS_ALLOWED_ORIGIN_REGEXES = [
     r"^http://localhost:\d+$",
     r"^http://127\.0\.0\.1:\d+$",
