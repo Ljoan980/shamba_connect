@@ -59,6 +59,14 @@ ASGI_APPLICATION = "shamba_backend.asgi.application"
 
 # MySQL — create the database before migrate:
 # CREATE DATABASE shamba_connect CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+import dj_database_url
+
+if os.environ.get("DATABASE_URL"):
+    DATABASES = {
+        "default":dj_database_url.config(
+            conn_max_age=600
+        )
+    }
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.mysql",
